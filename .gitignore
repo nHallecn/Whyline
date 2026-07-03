@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-server
+.env
+.whyline
+*.log
+.DS_Store
+
